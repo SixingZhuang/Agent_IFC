@@ -1,0 +1,1 @@
+{"time": "2026-12-05T21:39:20.575829+00:00", "model": "claude-haiku-5-5", "effort": "medium", "temperature": "1.0 (API default, not sent)", "max_turns": 10, "argv": ["--configs", "all", "--seeds", "0"], "n_episodes": 216}
